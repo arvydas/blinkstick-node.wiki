@@ -15,3 +15,12 @@ Run example:
 ```bash
 node examples/blink/blink.js
 ``` 
+
+# Documentation
+
+http://yui.github.io/yuidoc/
+
+```bash
+cd blinkstick-node/node_modules
+yuidoc --server 5000 blinkstick
+```
