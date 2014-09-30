@@ -4,7 +4,7 @@ Welcome to the BlinkStick for Node.js wiki!
 
     var blinkstick = require('blinkstick');
 
-To get the first blinkstick on your system:
+To get the first BlinkStick on your system:
 
     var led = blinkstick.findFirst();
 
@@ -14,7 +14,7 @@ To get all the serial numbers for BlinkStick(s) on your system:
         console.log(serials);
     });
 
-To get all the blinkstick(s) on your system:
+To get all the BlinkStick(s) on your system:
 
     var leds = blinkstick.findAll();
 
@@ -63,6 +63,9 @@ Blink, pulse and morph:
     led.blink(rgb, function() { /* called when color animation is complete */ });
     led.morph(rgb, function() { /* called when color animation is complete */ });
 
+You can find full up to date API documentation here:
+
+http://arvydas.gihub.io/blinkstick-node/
 
 ## Running examples
 
