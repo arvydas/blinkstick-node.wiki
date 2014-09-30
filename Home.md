@@ -68,7 +68,7 @@ Blink, pulse and morph:
 
 Navigate the the example directory, install dependencies and run the server:
 
-```
+```bash
 $> cd node_modules/blinkstick/examples/picker
 $> npm install
 $> node server
@@ -78,7 +78,7 @@ Then, in a browser, navigate to the url given in the console.
 
 Other examples require simply running:
 
-```
+```bash
 $> node node_modules/blinkstick/examples/[example_name]/[example.js]
 ```
 
