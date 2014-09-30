@@ -2,66 +2,85 @@ Welcome to the BlinkStick for Node.js wiki!
 
 ## Quick guide to blinkstick-node API
 
-    var blinkstick = require('blinkstick');
+```javascript
+var blinkstick = require('blinkstick');
+```
 
 To get the first BlinkStick on your system:
 
-    var led = blinkstick.findFirst();
+```javascript
+var led = blinkstick.findFirst();
+```
 
 To get all the serial numbers for BlinkStick(s) on your system:
 
-    blinkstick.findAllSerials(function(serials) {
-        console.log(serials);
-    });
+```javascript
+blinkstick.findAllSerials(function(serials) {
+    console.log(serials);
+});
+```
 
 To get all the BlinkStick(s) on your system:
 
-    var leds = blinkstick.findAll();
+```javascript
+var leds = blinkstick.findAll();
+```
 
 To get the serial number, manufacturer, or description associated with a BlinkStick:
 
-    led.getSerial(function(err, data) {
-        console.log(data);
-    });
+```javascript
+led.getSerial(function(err, data) {
+    console.log(data);
+});
 
-    led.getManufacturer(function(err, data) {
-        console.log(data);
-    });
+led.getManufacturer(function(err, data) {
+    console.log(data);
+});
 
-    led.getDescription(function(err, data) {
-        console.log(data);
-    });
+led.getDescription(function(err, data) {
+    console.log(data);
+});
+```
 
 To set the color:
 
-    // rgb is a '#RRGGBB' string
-    // red/green/blue are each numbers in [0..255]
-    // function is optional
+```javascript
+// rgb is a '#RRGGBB' string
+// red/green/blue are each numbers in [0..255]
+// function is optional
 
-    led.setColor(rgb, function() { /* called when color is changed */ });
-    led.setColor(red, green, blue, function() { /* called when color is changed */ });
+led.setColor(rgb, function() { /* called when color is changed */ });
+led.setColor(red, green, blue, function() { /* called when color is changed */ });
 
-    led.setColor('random', function() { /* called when color is changed */ });
+led.setColor('random', function() { /* called when color is changed */ });
 
-    led.turnOff();    // i.e., setColor(0, 0, 0)
+led.turnOff();    // i.e., setColor(0, 0, 0)
+```
 
 To set the color for BlinkStick Pro:
-    // All functions above work with additional options object
 
-    //Set random color for 4th LED on R channel 
-    led.setColor('random', { 'channel': 0, 'index': 4 }, function() { /* called when color is changed */ });
+```javascript
+// All functions above work with additional options object
+
+//Set random color for 4th LED on R channel 
+led.setColor('random', { 'channel': 0, 'index': 4 }, function() { /* called when color is changed */ });
+```
 
 To get the color:
 
-    led.getColor(function(red, green, blue) { ... });
-    led.getColorString(function(rgb) { ... });
+```javascript
+led.getColor(function(red, green, blue) { ... });
+led.getColorString(function(rgb) { ... });
+```
 
 Blink, pulse and morph:
 
-    //All color parameters and options work on these functions too
-    led.pulse(rgb, function() { /* called when color animation is complete */ });
-    led.blink(rgb, function() { /* called when color animation is complete */ });
-    led.morph(rgb, function() { /* called when color animation is complete */ });
+```javascript
+//All color parameters and options work on these functions too
+led.pulse(rgb, function() { /* called when color animation is complete */ });
+led.blink(rgb, function() { /* called when color animation is complete */ });
+led.morph(rgb, function() { /* called when color animation is complete */ });
+```
 
 You can find full up to date API documentation here:
 
