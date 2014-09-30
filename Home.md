@@ -85,8 +85,7 @@ Other examples require simply running:
 $> node node_modules/blinkstick/examples/[example_name]/[example.js]
 ```
 
-[[Install blinkstick-node directly from Github]]
-
 # Development
 
 [[Development Environment Setup]]
+[[Install blinkstick-node directly from Github]]
