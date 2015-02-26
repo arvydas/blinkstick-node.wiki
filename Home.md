@@ -106,5 +106,5 @@ $> node node_modules/blinkstick/examples/[example_name]/[example.js]
 
 # Development
 
-[[Development Environment Setup]]
-[[Install blinkstick-node directly from Github]]
+* [[Development Environment Setup]]
+* [[Install blinkstick-node directly from Github]]
