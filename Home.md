@@ -84,7 +84,7 @@ led.morph(rgb, function() { /* called when color animation is complete */ });
 
 You can find full up to date API documentation here:
 
-http://arvydas.gihub.io/blinkstick-node/
+http://arvydas.github.io/blinkstick-node/
 
 ## Running examples
 
