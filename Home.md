@@ -104,6 +104,10 @@ Other examples require simply running:
 $> node node_modules/blinkstick/examples/[example_name]/[example.js]
 ```
 
+# Additional Examples
+
+* [[Blink indefinitely and stop blinking when key is pressed]]
+
 # Development
 
 * [[Development Environment Setup]]
